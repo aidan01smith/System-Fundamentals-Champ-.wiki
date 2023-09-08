@@ -42,3 +42,31 @@ Binary Numbers and Base Systems
 Section summary
 
 In a microchip, electricity being turned on and off can be represented as 1 (for on) and 0 (for off). People usually use 10 symbols for all of our numbers which is called a base 10 system. In binary, since you only have two numbers, it is called a base 2 system.
+
+
+
+**Lab - Data Types and Representation**
+
+PART 1
+
+Were you able to find your text?(Format / yes or no): 
+- Yes (sometimes)
+Speculate about why these files contain different data and yet show the same text:
+- I believe they show different data because they are encoded differently. They have different subtexts which makes the encoding on them different (I think). 
+
+PART 2
+
+What program do you believe this image was created with?
+- I believe that the image was created with adobe photoshop because it says “Adobe Photoshop CS4 Macintosh”
+
+I have also hidden a secret message in this file, what is that message?
+- It says “you have found the hidden words!”
+
+PART 3
+
+
+What is the integer value of the largest positive 8-bit number you are able to create?
+- Unsigned, it would be 255. If we sign the number, though, it would only equate to -1. 
+What is the integer value of the smallest negative number you can create with a signed(remember, farthest left bit) 8-bit number?
+- The smallest number we can achieve is -128 with the signed numbers.
+
