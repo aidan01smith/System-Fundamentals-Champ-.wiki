@@ -43,7 +43,7 @@ Section summary
 
 In a microchip, electricity being turned on and off can be represented as 1 (for on) and 0 (for off). People usually use 10 symbols for all of our numbers which is called a base 10 system. In binary, since you only have two numbers, it is called a base 2 system.
 
-
+----------------------------------------------------------------------------------------------------------------------------------------------
 
 **Lab - Data Types and Representation**
 
