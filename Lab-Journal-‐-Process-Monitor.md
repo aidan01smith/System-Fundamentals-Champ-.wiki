@@ -1,5 +1,0 @@
-Summary:
-In this lab we learned to get a sense of how processes and threads function on a Windows computer. We used the program 'process explorer' and downloaded a 7-zip onto our VMs in order to analyze information about which processes are loaded into memory and which ones are executing. We figured out the thread ID (TID), the process ID (PID), and how to figure out a process that is running on a Windows machine. For example, the calculator application is labeled as win32calc.exe which is the name of its process. For an independent app research task, I chose notepad which was conveniently labeled as just simply 'notepad.exe'. 
-
-Analysis:
-It is interesting to see all of the threads that are loading each application on a Windows computer and how each process is labeled as something other than just 'calculator.exe'. I assume this is either how the process is designed, or how the computer designates a name to an application in order to compute it as efficiently as possible. 
